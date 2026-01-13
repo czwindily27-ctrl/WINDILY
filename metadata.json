@@ -1,0 +1,8 @@
+{
+  "name": "OmniTask AI Workspace",
+  "description": "A comprehensive AI productivity hub featuring multi-modal chat, high-fidelity image generation, and real-time voice interaction powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
